@@ -1,5 +1,31 @@
 # Changelog
 
+## [2.11.0](https://github.com/webhippie/prom-to-apt-dater/compare/v2.10.0...v2.11.0) (2026-12-07)
+
+* automated release update [skip ci] ([79f4498](https://github.com/webhippie/prom-to-apt-dater/commit/79f449884bed946302b017d7c233dbd1be3f50a6))
+* automated release update [skip ci] ([487a9b4](https://github.com/webhippie/prom-to-apt-dater/commit/487a9b46517b05f0f88a000ab8927fd7780558ac))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#319](https://github.com/webhippie/prom-to-apt-dater/issues/319)) ([c788c68](https://github.com/webhippie/prom-to-apt-dater/commit/c788c68d242505dca308418dc9d1180b30b0a65d))
+
+### Dependencies
+
+* **minor:** update alpine docker tag to v3.25 ([#317](https://github.com/webhippie/prom-to-apt-dater/issues/317)) ([a8c0628](https://github.com/webhippie/prom-to-apt-dater/commit/a8c06280bd926203e26084e27b29e90101907e4e))
+* **mise:** update dependency cosign to v3.1.5 ([#310](https://github.com/webhippie/prom-to-apt-dater/issues/310)) ([848c628](https://github.com/webhippie/prom-to-apt-dater/commit/848c6289bc7c2002a84137673f58df9558622445))
+* **mise:** update dependency cosign to v3.1.6 ([#311](https://github.com/webhippie/prom-to-apt-dater/issues/311)) ([71c4f9d](https://github.com/webhippie/prom-to-apt-dater/commit/71c4f9d9ba337756ef338037c7faccd53fa1415b))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.31.4 ([#309](https://github.com/webhippie/prom-to-apt-dater/issues/309)) ([bb40cd6](https://github.com/webhippie/prom-to-apt-dater/commit/bb40cd63ada13d07d157b9bbc887d01edf83d96b))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.0 ([#313](https://github.com/webhippie/prom-to-apt-dater/issues/313)) ([559aca8](https://github.com/webhippie/prom-to-apt-dater/commit/559aca841c03d76a921c61438a156ce055ada72d))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.2 ([#320](https://github.com/webhippie/prom-to-apt-dater/issues/320)) ([8bde196](https://github.com/webhippie/prom-to-apt-dater/commit/8bde196fd5e27d20e46ebe029c4fc30a6e6fb3a8))
+* **mise:** update dependency goreleaser to v2.20.4 ([#318](https://github.com/webhippie/prom-to-apt-dater/issues/318)) ([1bb376c](https://github.com/webhippie/prom-to-apt-dater/commit/1bb376c3406afe8028170e6d6905f65fe918e4de))
+* **mise:** update dependency goreleaser to v2.20.5 ([#322](https://github.com/webhippie/prom-to-apt-dater/issues/322)) ([43174bb](https://github.com/webhippie/prom-to-apt-dater/commit/43174bb67548587b86d1bbdff9279c3424a14868))
+* **mise:** update dependency hugo to v0.171.0 ([#314](https://github.com/webhippie/prom-to-apt-dater/issues/314)) ([19a9f2d](https://github.com/webhippie/prom-to-apt-dater/commit/19a9f2dd35b40d393c826ce158b17681b328e5f9))
+* **mise:** update dependency hugo to v0.171.1 ([#321](https://github.com/webhippie/prom-to-apt-dater/issues/321)) ([e30cdf3](https://github.com/webhippie/prom-to-apt-dater/commit/e30cdf33efc41f337c73360ffb208fdd70277033))
+* **mise:** update dependency prek to v0.5.12 ([#312](https://github.com/webhippie/prom-to-apt-dater/issues/312)) ([fd0d12c](https://github.com/webhippie/prom-to-apt-dater/commit/fd0d12ccd1a78969572779df9252390cb4095575))
+* **mise:** update dependency prek to v0.6.0 ([#315](https://github.com/webhippie/prom-to-apt-dater/issues/315)) ([5c01488](https://github.com/webhippie/prom-to-apt-dater/commit/5c014888dadc09d1fd80c9ca58d34910d0979666))
+* **mise:** update dependency prek to v0.6.1 ([#323](https://github.com/webhippie/prom-to-apt-dater/issues/323)) ([70f876d](https://github.com/webhippie/prom-to-apt-dater/commit/70f876def03136d28371e169acf38db28980d529))
+* **mise:** update dependency task to v3.55.0 ([#316](https://github.com/webhippie/prom-to-apt-dater/issues/316)) ([916e8a3](https://github.com/webhippie/prom-to-apt-dater/commit/916e8a3b847a72870572a15a5b9f2036680e00ea))
+
 ## [2.10.0](https://github.com/webhippie/prom-to-apt-dater/compare/v2.9.4...v2.10.0) (2026-11-23)
 
 * automated release update [skip ci] ([2ee4e59](https://github.com/webhippie/prom-to-apt-dater/commit/2ee4e59ccd169da9fffc0815be6ebc0c419eb16a))
