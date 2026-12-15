@@ -1,5 +1,27 @@
 # Changelog
 
+## [2.11.1](https://github.com/webhippie/prom-to-apt-dater/compare/v2.11.0...v2.11.1) (2026-12-15)
+
+* automated release update [skip ci] ([802aaf2](https://github.com/webhippie/prom-to-apt-dater/commit/802aaf2fe194e3d585b516216b8d3e8de193c56d))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#332](https://github.com/webhippie/prom-to-apt-dater/issues/332)) ([fa6bdba](https://github.com/webhippie/prom-to-apt-dater/commit/fa6bdba38405a0c08b2e56e048ae70133ab5f401))
+
+### Dependencies
+
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.3 ([#330](https://github.com/webhippie/prom-to-apt-dater/issues/330)) ([1da95c5](https://github.com/webhippie/prom-to-apt-dater/commit/1da95c5283457a1d8ff8d802d60d9576facaa4d2))
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#328](https://github.com/webhippie/prom-to-apt-dater/issues/328)) ([3fdf8c3](https://github.com/webhippie/prom-to-apt-dater/commit/3fdf8c3e481e1d2010a5b50d740e19523f7576f8))
+* **mise:** update dependency go to v1.27.5 ([#325](https://github.com/webhippie/prom-to-apt-dater/issues/325)) ([032c140](https://github.com/webhippie/prom-to-apt-dater/commit/032c14014273d66c0ee6b11fe539d0f229adfb93))
+* **mise:** update dependency golangci-lint to v2.16.0 ([#329](https://github.com/webhippie/prom-to-apt-dater/issues/329)) ([378261d](https://github.com/webhippie/prom-to-apt-dater/commit/378261dd14f0d409227f383eecf74f488bc164ae))
+* **mise:** update dependency goreleaser to v2.20.6 ([#331](https://github.com/webhippie/prom-to-apt-dater/issues/331)) ([66463fa](https://github.com/webhippie/prom-to-apt-dater/commit/66463fa1de24b1d63bb12040c087a7c0e7286880))
+* **mise:** update dependency hugo to v0.171.2 ([#324](https://github.com/webhippie/prom-to-apt-dater/issues/324)) ([f66ac9e](https://github.com/webhippie/prom-to-apt-dater/commit/f66ac9e9fbbd33a26fbde809c5f4e6d28ba19aa2))
+* **mise:** update dependency hugo to v0.172.0 ([#327](https://github.com/webhippie/prom-to-apt-dater/issues/327)) ([b9114e1](https://github.com/webhippie/prom-to-apt-dater/commit/b9114e1079f85f017d5d78be349ee1c6b5a8e66a))
+* **mise:** update dependency hugo to v0.172.1 ([#333](https://github.com/webhippie/prom-to-apt-dater/issues/333)) ([799a9ea](https://github.com/webhippie/prom-to-apt-dater/commit/799a9eacfe2335897d11b8912421ea8f8045c932))
+* **mise:** update dependency hugo to v0.172.2 ([#334](https://github.com/webhippie/prom-to-apt-dater/issues/334)) ([2a8c64c](https://github.com/webhippie/prom-to-apt-dater/commit/2a8c64c33ec2f940c7168f51a1a2fd29acc66ebd))
+* **mise:** update dependency hugo to v0.172.3 ([#335](https://github.com/webhippie/prom-to-apt-dater/issues/335)) ([0accc9b](https://github.com/webhippie/prom-to-apt-dater/commit/0accc9b2d258db46be9f283c312225e415245ea8))
+* **patch:** update golang docker tag to v1.27.5 ([#326](https://github.com/webhippie/prom-to-apt-dater/issues/326)) ([a2c405e](https://github.com/webhippie/prom-to-apt-dater/commit/a2c405e7efe0619c9effb31b200b16b967f145ac))
+
 ## [2.11.0](https://github.com/webhippie/prom-to-apt-dater/compare/v2.10.0...v2.11.0) (2026-12-07)
 
 * automated release update [skip ci] ([79f4498](https://github.com/webhippie/prom-to-apt-dater/commit/79f449884bed946302b017d7c233dbd1be3f50a6))
