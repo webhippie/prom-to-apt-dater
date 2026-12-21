@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.11.2](https://github.com/webhippie/prom-to-apt-dater/compare/v2.11.1...v2.11.2) (2026-12-21)
+
+* automated release update [skip ci] ([0bb12f6](https://github.com/webhippie/prom-to-apt-dater/commit/0bb12f614047b3145e811cb102deba2c572a709d))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#337](https://github.com/webhippie/prom-to-apt-dater/issues/337)) ([f660a41](https://github.com/webhippie/prom-to-apt-dater/commit/f660a4173433691c59ca0e88345061d84662669e))
+* **deps:** update docker digests ([#338](https://github.com/webhippie/prom-to-apt-dater/issues/338)) ([d894773](https://github.com/webhippie/prom-to-apt-dater/commit/d894773a4330c6a003d887c0e0145005c49fd57d))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#340](https://github.com/webhippie/prom-to-apt-dater/issues/340)) ([8ad6c4e](https://github.com/webhippie/prom-to-apt-dater/commit/8ad6c4e95c9cd258fd06b1f1ba9d6a9a6baa95d2))
+
+### Dependencies
+
+* **mise:** update dependency cosign to v3.1.7 ([#341](https://github.com/webhippie/prom-to-apt-dater/issues/341)) ([2e93f3b](https://github.com/webhippie/prom-to-apt-dater/commit/2e93f3b479b2c5e26771e67d17b88d224db42a67))
+* **mise:** update dependency github:sass/dart-sass to v2 ([#339](https://github.com/webhippie/prom-to-apt-dater/issues/339)) ([8367e5b](https://github.com/webhippie/prom-to-apt-dater/commit/8367e5bbd794d4610f7deae7c48781de393befe1))
+* **mise:** update dependency github:sass/dart-sass to v2.2.0 ([#343](https://github.com/webhippie/prom-to-apt-dater/issues/343)) ([7ea70ae](https://github.com/webhippie/prom-to-apt-dater/commit/7ea70ae1c0b5bb730527e4c92b1343ffe5da596c))
+* **mise:** update dependency hugo to v0.172.4 ([#342](https://github.com/webhippie/prom-to-apt-dater/issues/342)) ([d776d50](https://github.com/webhippie/prom-to-apt-dater/commit/d776d50964881d1dabb228a4882c969f39a56a7b))
+* **mise:** update dependency prek to v0.6.2 ([#344](https://github.com/webhippie/prom-to-apt-dater/issues/344)) ([07d1226](https://github.com/webhippie/prom-to-apt-dater/commit/07d1226670f42f49cd271bd133892c80ff47bf66))
+
 ## [2.11.1](https://github.com/webhippie/prom-to-apt-dater/compare/v2.11.0...v2.11.1) (2026-12-15)
 
 * automated release update [skip ci] ([802aaf2](https://github.com/webhippie/prom-to-apt-dater/commit/802aaf2fe194e3d585b516216b8d3e8de193c56d))
